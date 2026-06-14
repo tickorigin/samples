@@ -1,0 +1,14 @@
+# tickorigin repo manifest
+# repo: samples
+# generated_utc: 2026-06-14T09:35:13Z
+# commit: 5a2c7f51fe8aee004c529191167d6f28553e1377
+# author: Jan Lohmer <hello@tickorigin.com>
+# note: sha256 of every tracked-tree file (excludes .git and MANIFEST.txt itself)
+
+c6d97c1dc4ab52950f9d098fb048ac5b7037f0b8e20791c04eb54f162ac7c8d7  .gitignore
+15736bfbec1a3f8c1adac489ca591d90eecc04c821c65f4550a5bb94fa1b435e  README.md
+8b046fff54faeac34cc0937aacf6f074a2007565d39bcbcdc27848c3183493af  TERMS.md
+da97a04a2a579c23134bdd7d6e8ef359bee7827f27ccaf5c8013d079a6aead4b  data/edgex_BTC-PERP_2026-06-13_12.parquet
+b3b098b33d4fd417e8c513cfeae2717ff95a01995e2a277f1fdf89b865a9e4da  data/extended_BTC-PERP_2026-06-13_12.parquet
+97c837ed655a37ef64a5ae24913945e113a38d1a781457a0f5f4279fa337c9f5  data/pacifica_BTC-PERP_2026-06-13_12.parquet
+36ab932077be26be3ddc42b48f4a61d3ce66fb4e5ffcc644f83280fe7c555c0e  demo.ipynb

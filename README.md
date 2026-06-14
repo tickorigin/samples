@@ -37,6 +37,14 @@ File naming: `{venue}_{symbol}_{YYYY-MM-DD}_{HH}.parquet`.
 The **dual timestamp** (`ts_event` + `ts_recv`) is the point: it lets you measure
 real capture latency rather than trusting a single, opaque timestamp.
 
+### Note on `side` (pacifica)
+
+For **pacifica**, the aggressor `side` is **best-effort**: it is derived from the
+venue's order-flow direction field and is **not yet verified against the venue's
+own definition**. We surface this rather than hide it — in the spirit of "gaps
+published, not hidden". `edgex` and `extended` carry an explicit aggressor side and
+are unaffected.
+
 ## Run the demo
 
 ```bash
