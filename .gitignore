@@ -1,1 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets — never commit
+.env
+*.pem
+*.key
+id_*
+*.crt
+
+# Local staging artifacts
 .staging_*
+
+# NOTE: data/*.parquet sample slices ARE tracked on purpose.
